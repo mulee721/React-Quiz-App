@@ -1,0 +1,21 @@
+.start-screen {
+  text-align: center;
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.start-btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px 32px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.start-btn:hover {
+  background-color: #45a049;
+}
